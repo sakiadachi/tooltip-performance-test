@@ -11,6 +11,11 @@ const router = createRouter({
       path: '/test/title-global-attribute',
       component: () => import('../pages/test/TitleGlobalAttribute.vue'),
     },
+    {
+      path: '/test/popover-tooltip',
+      component: () => import('../pages/test/PopoverTooltip.vue'),
+    },
+
   ],
 })
 

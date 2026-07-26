@@ -1,5 +1,9 @@
 <script setup lang="ts">
+import { onMounted } from 'vue';
 const items = Array.from({ length: 2000 }, (_, i) => i + 1)
+onMounted(()=> {
+  document.title = 'HTML title global attribute'
+})
 </script>
 
 <template>

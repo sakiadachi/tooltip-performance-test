@@ -6,6 +6,10 @@
   <li>
     <a href="/test/title-global-attribute">HTML title global attribute test page</a>
   </li>
+  <li>
+    <a href="/test/popover-tooltip">HTML Popover API tooltip test page</a>
+  </li>
+
 </ul>
 </template>
 
